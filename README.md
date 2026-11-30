@@ -71,9 +71,6 @@ These are open. The rest is private, or running in production where the code doe
 | **[sonder-skills](https://github.com/aliance-team/sonder-skills)** | 80+ machine-parseable skills that make an agent plan, review, and ship without faking green. | Markdown |
 | **[agent-evals](https://github.com/carloseur24/agent-evals)** | Scored regression tests for agents. Scores the trajectory and the artifact, never a single reply. | Node.js |
 | **[ai-editing-workflow](https://github.com/carloseur24/ai-editing-workflow)** | Deterministic, agentic video editing and motion design pipeline. | Python, FFmpeg |
-| **[fastcatalog-api](https://github.com/carloseur24/fastcatalog-api)** | Backend for the FastCatalog storefront and its product flow. | — |
-| **[podcastlity](https://github.com/carloseur24/podcastlity)** | CLI for automating audio processing across social pipelines. | Python |
-| **[video-converter](https://github.com/carloseur24/video-converter)** | Any format in, the one you need out. | Python, FFmpeg |
 
 ---
 
