@@ -1,5 +1,7 @@
 # Carlos Uzcátegui
 
+**English** · [Español](README.es.md)
+
 **You can hire ten developers and still not own the system.**
 
 I'm a mid-senior software architect and AI agent specialist. I build the glue nobody budgets for: the workflow that connects the ad, the bot, the panel, the database, and the person who has to close the sale.
