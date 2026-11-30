@@ -1,5 +1,7 @@
 # Carlos Uzcátegui
 
+**English** · [Español](README.es.md)
+
 **You can hire ten developers and still not own the system.**
 
 I'm a mid-senior software architect and AI agent specialist. I build the glue nobody budgets for: the workflow that connects the ad, the bot, the panel, the database, and the person who has to close the sale.
@@ -17,6 +19,17 @@ That is the part I work on.
 - **Architecture that survives production.** One Nx monorepo, many apps, PHP and TypeScript, deployed and maintained. Not a demo that dies when the pitch ends.
 - **AI agent workflows, not chatbots.** Skills, evals, guardrails, MCP. Agents that plan, execute, and fail closed instead of inventing a green result.
 - **Revenue integrations.** Meta Ads → IG funnel → buy page → appointment bot → close. The tracking in between is the product.
+
+---
+
+## Services
+
+- **AI agent integration.** I wire agents into your stack: MCP, tools, guardrails, evals, and a failure mode that tells the truth.
+- **Automation, with or without AI.** If a script solves it, a script. If an agent solves it, an agent. The tool follows the problem, not the hype.
+- **Software architecture consulting.** One monorepo or ten services: I map what you have, name what is breaking, and leave a plan you can run.
+- **Landing pages for SEO and AEO.** So Google ranks them and answer engines quote them. Structure, content, schema, speed.
+
+AEO is the ranking that happens inside ChatGPT, Perplexity, and Google's AI answers.
 
 ---
 
