@@ -1,6 +1,6 @@
 # Carlos Uzcátegui
 
-Full-stack developer. I build the systems behind the product: the panel, the API, the bot, the deploy.
+Mid-senior software architect and AI agent specialist. I design the systems and the agent workflows that run them: the panel, the API, the bot, the deploy.
 
 Venezuela. Laravel, React, TypeScript, Python.
 
@@ -8,11 +8,25 @@ Venezuela. Laravel, React, TypeScript, Python.
 
 ---
 
-Four years ago this profile was a roadmap card and a list of technologies.
+I started as a junior full-stack in 2023. My first portfolio said "23 months programming" and listed four client projects.
 
-The list got shorter. The systems got bigger.
+Four years later the list is shorter and the systems are bigger.
 
-Today I build **SCAEM**, emergency and operations software running in Venezuela, and **Sonderbox**, where I build the plumbing that turns ads into closed sales.
+Today I architect **SCAEM**, emergency and operations software running in Venezuela, and build **Sonderbox**, the machine that turns ads into closed sales.
+
+---
+
+## Track record
+
+The old portfolio needs no link. It is the backlog.
+
+| Year | Where | What I did |
+|---|---|---|
+| 2023 | **Merkapp** (Panama) | Shopify + Sanity CMS for a delivery supermarket. Designed and customized the content workflow. |
+| 2023 | **Design City** (Panama) | Next.js corporate site: hero, services, company, automated lead email. |
+| 2023 | **Fenixsoft** | Astro + TypeScript storefront. Figma to responsive build, SEO included. |
+| 2023 | **Invoicefy** | Next.js + NestJS + MongoDB. API, JWT auth, and PDF delivery notes. |
+| Now | **SCAEM** | Architecture and delivery across the emergency platform below. |
 
 ---
 
@@ -79,7 +93,7 @@ Some are finished. Some are honest experiments. All of them are code I can open 
 
 ## Contact
 
-Portfolio: [carlos-uscategui.com](https://carlos-uscategui.com)
+Portfolio: `carlosuzt.me` — new landing in progress. Until then, this README and the repos above are the portfolio.
 
 If you want to build a system instead of a slide, write to me.
 
