@@ -22,6 +22,17 @@ Esa es la parte en la que trabajo.
 
 ---
 
+## Servicios
+
+- **Integración de agentes de IA.** Conecto agentes a tu stack: MCP, herramientas, guardrails, evals y un modo de falla que dice la verdad.
+- **Automatización, con o sin IA.** Si un script lo resuelve, script. Si un agente lo resuelve, agente. La herramienta sigue al problema, no a la moda.
+- **Consultoría de arquitectura de software.** Un monorepo o diez servicios: mapeo lo que tienes, nombro lo que está roto y te dejo un plan que puedes ejecutar.
+- **Landings para SEO y AEO.** Para que Google las rankee y los motores de respuesta las citen. Estructura, contenido, schema, velocidad.
+
+AEO es el ranking que pasa dentro de ChatGPT, Perplexity y las respuestas de IA de Google.
+
+---
+
 ## Prueba, no promesas
 
 ### SCAEM — software de emergencias corriendo en Venezuela
