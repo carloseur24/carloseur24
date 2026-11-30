@@ -1,59 +1,41 @@
 # Carlos Uzcátegui
 
-Mid-senior software architect and AI agent specialist. I design the systems and the agent workflows that run them: the panel, the API, the bot, the deploy.
+**You can hire ten developers and still not own the system.**
+
+I'm a mid-senior software architect and AI agent specialist. I build the glue nobody budgets for: the workflow that connects the ad, the bot, the panel, the database, and the person who has to close the sale.
 
 Venezuela. Laravel, React, TypeScript, Python.
 
-[![roadmap.sh](https://roadmap.sh/card/wide/6651de42d6b907c7f7ba1bf4?variant=dark&roadmaps=%2Cprompt-engineering%2C68cf5e941a0296edefb25152)](https://roadmap.sh)
+---
+
+## The gap
+
+A landing page is cheap. A bot is cheaper. Neither one pays you back if the data stops moving at 11:40 pm and there is no one watching.
+
+That is the part I work on.
+
+- **Architecture that survives production.** One Nx monorepo, many apps, PHP and TypeScript, deployed and maintained. Not a demo that dies when the pitch ends.
+- **AI agent workflows, not chatbots.** Skills, evals, guardrails, MCP. Agents that plan, execute, and fail closed instead of inventing a green result.
+- **Revenue integrations.** Meta Ads → IG funnel → buy page → appointment bot → close. The tracking in between is the product.
 
 ---
 
-I started as a junior full-stack in 2023. My first portfolio said "23 months programming" and listed four client projects.
+## Proof, not promises
 
-Four years later the list is shorter and the systems are bigger.
+### SCAEM — emergency software running in Venezuela
 
-Today I architect **SCAEM**, emergency and operations software running in Venezuela, and build **Sonderbox**, the machine that turns ads into closed sales.
+Real incidents. Real users. Production, not a case study.
 
----
-
-## Track record
-
-The old portfolio needs no link. It is the backlog.
-
-| Year | Where | What I did |
-|---|---|---|
-| 2023 | **Merkapp** (Panama) | Shopify + Sanity CMS for a delivery supermarket. Designed and customized the content workflow. |
-| 2023 | **Design City** (Panama) | Next.js corporate site: hero, services, company, automated lead email. |
-| 2023 | **Fenixsoft** | Astro + TypeScript storefront. Figma to responsive build, SEO included. |
-| 2023 | **Invoicefy** | Next.js + NestJS + MongoDB. API, JWT auth, and PDF delivery notes. |
-| Now | **SCAEM** | Architecture and delivery across the emergency platform below. |
-
----
-
-## SCAEM
-
-Emergency response and operations software for real incidents, not demos. One Nx monorepo, many apps, PHP and TypeScript, maintained in production.
-
-| App | What it does |
+| System | What it does |
 |---|---|
-| **Panic Button** (`bp.scaem.app`) | SOS alerts with real-time response |
-| **SAR** (`sar.scaem.app`) | Remote video assistance between medical staff and patients |
 | **Nexovial** (`nexovial.net`) | Vial emergency incident and service management |
 | **SCAEM** (`scaem.app`) | Road network monitoring and incident reporting |
-| **Location** (`location.scaem.app`) | Live Chatwoot location extraction on Google Maps |
-| **Dashboard** (`dashboard.scaem.app`) | Admin control plane for the whole system |
-| **Cobranza + CobranzaBot** | Collections, plus automated fiscal invoice emission with Playwright |
-| **ScrapMap** | Traffic capture and congestion analysis (FastAPI, Playwright, OpenCV) |
-| **QRNet / Carnets** | QR credentials, public forms, and dashboards |
-| **DE Hub** | Expo app that opens the ecosystem in one place |
+| **ZUR** (`zur.dataemergencia.com`) | Emergency data platform: panic button, digital medical records, multi-tenant reporting |
+| **QRNet** (`qrnet.app`) | QR credentials, public forms, and dashboards |
 
-The stack is not the point. A panic button that does not work is not a product.
+A panic button that does not work is not a product.
 
----
-
-## Sonderbox
-
-My side-hustle turned commercial system.
+### Sonderbox — the machine behind the ads
 
 - **Meta Ads architectures** for product sales: IG bot funnels, ads that land on a buy page, and the tracking in between.
 - **Appointment-setting bots** so leads get qualified and closed faster.
@@ -64,20 +46,31 @@ I don't sell "growth". I build the machine and watch the numbers.
 
 ---
 
-## Side projects
+## Track record
+
+The old portfolio needs no link. It is the backlog.
+
+| Year | Where | What I did |
+|---|---|---|
+| 2023 | **Merkapp** (Panama) | Shopify + Sanity CMS for a delivery supermarket |
+| 2023 | **Design City** (Panama) | Next.js corporate site + automated lead email |
+| 2023 | **Fenixsoft** | Astro + TypeScript storefront, design to SEO |
+| 2023 | **Invoicefy** | Next.js + NestJS + MongoDB: API, JWT auth, PDFs |
+| Now | **SCAEM** | Architecture and delivery across the emergency platform |
+
+I started as a junior full-stack in 2023. Four years later the systems are mine to design.
+
+---
+
+## Public work
+
+These are open. The rest is private, or running in production where the code does not belong in a public repo.
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[sonder-skills](https://github.com/aliance-team/sonder-skills)** | 80+ machine-parseable skills that make an agent plan, review, and ship without faking green. Markdown only, zero runtime dependencies. | Markdown |
-| **[agent-evals](https://github.com/carloseur24/agent-evals)** | Sandboxed, scored regression tests for agents. Scores the trajectory and the artifact, never a single reply. | Node.js |
+| **[sonder-skills](https://github.com/aliance-team/sonder-skills)** | 80+ machine-parseable skills that make an agent plan, review, and ship without faking green. | Markdown |
+| **[agent-evals](https://github.com/carloseur24/agent-evals)** | Scored regression tests for agents. Scores the trajectory and the artifact, never a single reply. | Node.js |
 | **[ai-editing-workflow](https://github.com/carloseur24/ai-editing-workflow)** | Deterministic, agentic video editing and motion design pipeline. | Python, FFmpeg |
-| **[invoicefy](https://github.com/carloseur24/invoicefy)** | Invoicing app, second build. The first one taught me what not to do. | Laravel, React |
-| **[qrnet.app](https://github.com/carloseur24/qrnet.app)** | QR credentials, public forms, and dashboards. | Laravel, React |
-| **[ganaconchacon.com](https://github.com/aliance-team/ganaconchacon.com)** / **[tony-rifas](https://github.com/aliance-team/tony-rifas)** | Raffle sales, payment verification, and ticket operations. | Astro, Supabase |
-| **[promptify](https://github.com/carloseur24/promptify)** | Prompt audit tool: finds the weak part of a prompt and proposes the fix. | Python |
-| **[whatsapp-microservice](https://github.com/aliance-team/whatsapp-microservice)** | Business-agnostic Laravel microservice boilerplate with OpenAPI validation. | Laravel |
-
-Some are finished. Some are honest experiments. All of them are code I can open and explain.
 
 ---
 
@@ -91,10 +84,12 @@ Some are finished. Some are honest experiments. All of them are code I can open 
 
 ---
 
-## Contact
+## Who this is not for
 
-Portfolio: `carlosuzt.me` — new landing in progress. Until then, this README and the repos above are the portfolio.
+If you need a template site by Friday, I'm not your guy. Plenty of people do that well.
 
-If you want to build a system instead of a slide, write to me.
+If you need the system that decides whether Friday's launch survives the weekend, keep reading, and write to me.
+
+Portfolio: `carlosuzt.me` — new landing in progress. Until then, this README is the portfolio.
 
 📩 carloseur24@gmail.com
